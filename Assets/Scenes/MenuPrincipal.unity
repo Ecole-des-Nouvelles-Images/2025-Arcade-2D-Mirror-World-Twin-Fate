@@ -1203,6 +1203,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 547959968}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
 --- !u!114 &346065110
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2258,7 +2270,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7014043000558165828, guid: abed0b7207dc1d345b122a273e3f9333, type: 3}
   m_PrefabInstance: {fileID: 666324619}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 587505453}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ea915faee4d62bb4b890c60ffa91db60, type: 3}
@@ -2273,6 +2285,11 @@ RectTransform:
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7262513717620457074, guid: 331fd6f088d145b41bee2d2850b08c20, type: 3}
   m_PrefabInstance: {fileID: 429669511}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &547959968 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 142001218037492565, guid: c45952c14f0bfa54eb55b8135b63197a, type: 3}
+  m_PrefabInstance: {fileID: 57372624}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &557730512
 GameObject:
@@ -2453,6 +2470,11 @@ MonoBehaviour:
   references:
     version: 2
     RefIds: []
+--- !u!1 &587505453 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6624481521380571424, guid: abed0b7207dc1d345b122a273e3f9333, type: 3}
+  m_PrefabInstance: {fileID: 666324619}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &625955972
 GameObject:
   m_ObjectHideFlags: 0
@@ -3101,7 +3123,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1342446834466738556, guid: c45952c14f0bfa54eb55b8135b63197a, type: 3}
   m_PrefabInstance: {fileID: 57372624}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 547959968}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ea915faee4d62bb4b890c60ffa91db60, type: 3}
@@ -3128,7 +3150,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7021878344742486432, guid: bd6e3042f882f4c4cb89945c1385ed1e, type: 3}
   m_PrefabInstance: {fileID: 2068889655}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 1605549035}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ea915faee4d62bb4b890c60ffa91db60, type: 3}
@@ -4207,6 +4229,18 @@ MonoBehaviour:
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1605549035}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
         m_CallState: 2
 --- !u!114 &1331589073
 MonoBehaviour:
@@ -5390,6 +5424,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1605549035 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8452182652885339369, guid: bd6e3042f882f4c4cb89945c1385ed1e, type: 3}
+  m_PrefabInstance: {fileID: 2068889655}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1612051977
 GameObject:
   m_ObjectHideFlags: 0
@@ -5957,7 +5996,7 @@ GameObject:
   - component: {fileID: 1884236234}
   - component: {fileID: 1884236237}
   m_Layer: 5
-  m_Name: Button
+  m_Name: ButtonControle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6063,6 +6102,18 @@ MonoBehaviour:
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 587505453}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
         m_CallState: 2
 --- !u!114 &1884236235
 MonoBehaviour:
